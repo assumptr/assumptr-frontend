@@ -1,26 +1,69 @@
 @import "tailwindcss";
 
+/*
+ * Assumptr design tokens.
+ * Source: docs/assumptr frontend documentation.docx §8 (Design Tokens).
+ * The app has one theme (dark) — there is no light mode in the spec.
+ */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --void: #020409;
+  --abyss: #0b0f1a;
+  --deep: #111827;
+  --elevated: #1a2436;
+  --border: #243347;
+  --border2: #2e4060;
+
+  --strike: #ff4d00;
+  --s-dim: #ff7a33;
+  --s-bg: rgba(255, 77, 0, 0.08);
+
+  --chalk: #f5f7fa;
+  --mist: #94a3b8;
+  --fog: #64748b;
+
+  --pass: #00d97e;
+  --fail: #ff3355;
+  --warn: #ffb020;
+  --info: #4b8ef0;
+
+  --r: 4px;
+  --r2: 8px;
+  --r3: 12px;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --color-void: var(--void);
+  --color-abyss: var(--abyss);
+  --color-deep: var(--deep);
+  --color-elevated: var(--elevated);
+  --color-border: var(--border);
+  --color-border2: var(--border2);
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-strike: var(--strike);
+  --color-s-dim: var(--s-dim);
+  --color-s-bg: var(--s-bg);
+
+  --color-chalk: var(--chalk);
+  --color-mist: var(--mist);
+  --color-fog: var(--fog);
+
+  --color-pass: var(--pass);
+  --color-fail: var(--fail);
+  --color-warn: var(--warn);
+  --color-info: var(--info);
+
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+  --font-mono: var(--font-mono);
+
+  --radius-r: var(--r);
+  --radius-r2: var(--r2);
+  --radius-r3: var(--r3);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--void);
+  color: var(--chalk);
+  font-family: var(--font-body), Arial, Helvetica, sans-serif;
+  font-size: 13px;
 }
