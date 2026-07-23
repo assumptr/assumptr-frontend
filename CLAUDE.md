@@ -52,7 +52,7 @@ The correct model — aligned with the engine (`scope.py` keys scope per-`(subsc
 
 ### Design tokens (from the spec — unchanged)
 
-Strike orange `#FF4D00` (primary / seam glow), Pass green `#00D97E`, dark backgrounds around `#020409`/`#0b0f1a`. The generated HTML report in the engine (`assumptr-api/sentinel.py`) already uses this palette — match it for visual consistency between the app and its reports.
+Strike red `#DE0D0F` (primary / seam glow), Pass green `#00D97E`, dark backgrounds around `#020409`/`#0b0f1a`. The generated HTML report in the engine (`assumptr-api/sentinel.py`) already uses this palette — match it for visual consistency between the app and its reports.
 
 ## Talking to the backend
 

@@ -12,7 +12,7 @@ export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
 
 const VARIANT_CLASSES: Record<Variant, string> = {
   primary:
-    "bg-strike text-white border border-transparent hover:shadow-[0_0_20px_rgba(255,77,0,0.45)]",
+    "bg-strike text-white border border-transparent hover:shadow-[0_0_20px_rgba(222,13,15,0.45)]",
   ghost:
     "bg-transparent text-mist border border-border hover:text-strike hover:border-strike",
   danger:
