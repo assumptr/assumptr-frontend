@@ -1,5 +1,5 @@
 # Assumptr Web Frontend
-
+ 
 This is the web frontend for **Assumptr**, built with [Next.js](https://nextjs.org/) (App Router), React 19, Tailwind CSS v4, and TypeScript.
 
 ## Product Vision & Description
