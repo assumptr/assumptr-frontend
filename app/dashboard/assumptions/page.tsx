@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Badge, Button, HudCard } from "@/components/ui";
-import { ASSUMPTION_TEMPLATES, type SecurityAssumption } from "@/lib/mockData";
+import { ASSUMPTION_TEMPLATES, type SecurityAssumption } from "@/lib/mock-data";
 
 const CATEGORIES = [
   { id: "ALL", name: "All Categories (A-O)" },

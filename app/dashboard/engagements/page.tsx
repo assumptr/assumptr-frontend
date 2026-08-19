@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { Badge, Button, HudCard } from "@/components/ui";
-import { SAMPLE_ENGAGEMENTS } from "@/lib/mockData";
+import { SAMPLE_ENGAGEMENTS } from "@/lib/mock-data";
 
 export default function EngagementsPage() {
   const [mounted, setMounted] = useState(false);
